@@ -1,0 +1,5 @@
+{
+  "name": "ExamAI - Personal Prep Assistant",
+  "description": "A comprehensive AI-powered exam preparation tool that generates MCQs from uploaded content, tracks performance, and supports multiple study modes.",
+  "requestFramePermissions": []
+}
